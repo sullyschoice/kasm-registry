@@ -1,0 +1,54 @@
+{
+  "description": "Brush is an open-source 3D reconstruction engine using Gaussian splatting. Train and view splats from COLMAP or Nerfstudio datasets, accelerated on any modern GPU through WebGPU/Vulkan.",
+  "docker_registry": "https://sccr.sullyschoice.net",
+  "image_src": "brush.png",
+  "gpu_count": 1,
+  "run_config": {},
+  "exec_config": {},
+  "categories": [
+    "Multimedia",
+    "Utilities",
+    "3D"
+  ],
+  "friendly_name": "Brush",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.17.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-brush:1.19.0-rolling",
+      "uncompressed_size_mb": 5300,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.18.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-brush:1.19.0-rolling",
+      "uncompressed_size_mb": 5300,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-brush:1.19.0-rolling",
+      "uncompressed_size_mb": 5300,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.20.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-brush:1.20.0-rolling",
+      "uncompressed_size_mb": 5300,
+      "available_tags": [
+        "1.20.0-rolling"
+      ]
+    }
+  ]
+}
