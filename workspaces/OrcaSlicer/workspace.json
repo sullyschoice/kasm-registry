@@ -1,0 +1,53 @@
+{
+  "description": "OrcaSlicer is an open-source slicer for 3D printing. Prepare, calibrate and slice models for Bambu Lab, Prusa, Voron, Creality and many other printers. A GPU is optional.",
+  "docker_registry": "https://sccr.sullyschoice.net",
+  "image_src": "orcaslicer.png",
+  "gpu_count": 0,
+  "run_config": {},
+  "exec_config": {},
+  "categories": [
+    "Utilities",
+    "3D"
+  ],
+  "friendly_name": "OrcaSlicer",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.17.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-orcaslicer:1.19.0-rolling",
+      "uncompressed_size_mb": 6000,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.18.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-orcaslicer:1.19.0-rolling",
+      "uncompressed_size_mb": 6000,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-orcaslicer:1.19.0-rolling",
+      "uncompressed_size_mb": 6000,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.20.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-orcaslicer:1.20.0-rolling",
+      "uncompressed_size_mb": 6100,
+      "available_tags": [
+        "1.20.0-rolling"
+      ]
+    }
+  ]
+}
