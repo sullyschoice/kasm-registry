@@ -1,0 +1,53 @@
+{
+  "description": "Bambu Studio is Bambu Lab's open-source slicer for 3D printing. Prepare, slice and send models to Bambu Lab and other 3D printers. A GPU is optional.",
+  "docker_registry": "https://sccr.sullyschoice.net",
+  "image_src": "bambu-studio.png",
+  "gpu_count": 0,
+  "run_config": {},
+  "exec_config": {},
+  "categories": [
+    "Utilities",
+    "3D"
+  ],
+  "friendly_name": "Bambu Studio",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.17.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-bambu-studio:1.19.0-rolling",
+      "uncompressed_size_mb": 5800,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.18.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-bambu-studio:1.19.0-rolling",
+      "uncompressed_size_mb": 5800,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-bambu-studio:1.19.0-rolling",
+      "uncompressed_size_mb": 5800,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.20.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-bambu-studio:1.20.0-rolling",
+      "uncompressed_size_mb": 5900,
+      "available_tags": [
+        "1.20.0-rolling"
+      ]
+    }
+  ]
+}

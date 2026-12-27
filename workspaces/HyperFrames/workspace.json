@@ -1,0 +1,54 @@
+{
+  "description": "HyperFrames turns HTML into video. Describe the video you want to Claude Code, watch it take shape in the Studio preview in Chrome, and render an MP4. The HyperFrames skills come preinstalled; sign in with your own Claude account.",
+  "docker_registry": "https://sccr.sullyschoice.net",
+  "image_src": "hyperframes.png",
+  "gpu_count": 0,
+  "run_config": {},
+  "exec_config": {},
+  "categories": [
+    "AI",
+    "Multimedia",
+    "Development"
+  ],
+  "friendly_name": "HyperFrames",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.17.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-hyperframes:1.19.0-rolling",
+      "uncompressed_size_mb": 17800,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.18.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-hyperframes:1.19.0-rolling",
+      "uncompressed_size_mb": 17800,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-hyperframes:1.19.0-rolling",
+      "uncompressed_size_mb": 17800,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.20.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-hyperframes:1.20.0-rolling",
+      "uncompressed_size_mb": 17500,
+      "available_tags": [
+        "1.20.0-rolling"
+      ]
+    }
+  ]
+}
