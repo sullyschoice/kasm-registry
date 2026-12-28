@@ -1,9 +1,9 @@
 {
-  "description": "Check and repair 3D models for printing. Opens STL, OBJ, 3MF and GLB, including models from TRELLIS.2 and Hunyuan3D, fixes holes and bad edges, and saves STL or 3MF. No GPU needed; files stay in the session.",
+  "description": "Check and repair 3D models for printing. Opens STL, OBJ, 3MF and GLB, including models from TRELLIS.2 and Hunyuan3D, makes thin AI models solid enough to print, fixes holes and bad edges, and saves STL or 3MF. No GPU needed; files stay in the session.",
   "docker_registry": "https://sccr.sullyschoice.net",
   "image_src": "stl-repair.png",
   "cores": 2,
-  "memory": 4096,
+  "memory": 6144,
   "run_config": {},
   "exec_config": {},
   "categories": [
@@ -18,7 +18,7 @@
     {
       "version": "1.17.x",
       "image": "sccr.sullyschoice.net/sullyschoice/kasm-stl-repair:1.19.0-rolling",
-      "uncompressed_size_mb": 6100,
+      "uncompressed_size_mb": 6200,
       "available_tags": [
         "1.19.0-rolling",
         "latest"
@@ -27,7 +27,7 @@
     {
       "version": "1.18.x",
       "image": "sccr.sullyschoice.net/sullyschoice/kasm-stl-repair:1.19.0-rolling",
-      "uncompressed_size_mb": 6100,
+      "uncompressed_size_mb": 6200,
       "available_tags": [
         "1.19.0-rolling",
         "latest"
@@ -36,7 +36,7 @@
     {
       "version": "1.19.x",
       "image": "sccr.sullyschoice.net/sullyschoice/kasm-stl-repair:1.19.0-rolling",
-      "uncompressed_size_mb": 6100,
+      "uncompressed_size_mb": 6200,
       "available_tags": [
         "1.19.0-rolling",
         "latest"
@@ -45,7 +45,7 @@
     {
       "version": "1.20.x",
       "image": "sccr.sullyschoice.net/sullyschoice/kasm-stl-repair:1.20.0-rolling",
-      "uncompressed_size_mb": 6300,
+      "uncompressed_size_mb": 6450,
       "available_tags": [
         "1.20.0-rolling"
       ]
