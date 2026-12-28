@@ -1,0 +1,51 @@
+{
+  "description": "OpenRA recreates the classic Command & Conquer real-time strategy games. Includes Red Alert, Tiberian Dawn and Dune 2000; the original game files are downloaded on first start. A GPU is optional.",
+  "docker_registry": "https://sccr.sullyschoice.net",
+  "image_src": "openra.png",
+  "run_config": {},
+  "exec_config": {},
+  "categories": [
+    "Games"
+  ],
+  "friendly_name": "OpenRA",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.17.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-openra:1.19.0-rolling",
+      "uncompressed_size_mb": 5600,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.18.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-openra:1.19.0-rolling",
+      "uncompressed_size_mb": 5600,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-openra:1.19.0-rolling",
+      "uncompressed_size_mb": 5600,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.20.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-openra:1.20.0-rolling",
+      "uncompressed_size_mb": 5600,
+      "available_tags": [
+        "1.20.0-rolling"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "description": "ET: Legacy is an open-source client for Wolfenstein: Enemy Territory, the free team-based multiplayer shooter. The original game data is downloaded on first start. A GPU is recommended.",
+  "docker_registry": "https://sccr.sullyschoice.net",
+  "image_src": "et-legacy.png",
+  "run_config": {
+    "environment": {
+      "KVNC_POINTER_GAME_MODE": "true"
+    }
+  },
+  "exec_config": {},
+  "categories": [
+    "Games"
+  ],
+  "friendly_name": "ET: Legacy",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.17.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-et-legacy:1.19.0-rolling",
+      "uncompressed_size_mb": 5400,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.18.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-et-legacy:1.19.0-rolling",
+      "uncompressed_size_mb": 5400,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-et-legacy:1.19.0-rolling",
+      "uncompressed_size_mb": 5400,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.20.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-et-legacy:1.20.0-rolling",
+      "uncompressed_size_mb": 5400,
+      "available_tags": [
+        "1.20.0-rolling"
+      ]
+    }
+  ]
+}
