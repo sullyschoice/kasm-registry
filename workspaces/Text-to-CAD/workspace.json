@@ -1,0 +1,55 @@
+{
+  "description": "Design real, editable CAD models by describing them. Claude Code builds the model with text-to-cad while you watch it in the viewer. Can use photos and STL scans as references, and exports STEP, STL, 3MF and GLB. Includes GIMP and nomacs; sign in with your own Claude account.",
+  "docker_registry": "https://sccr.sullyschoice.net",
+  "image_src": "texttocad.png",
+  "cores": 4,
+  "memory": 8192,
+  "run_config": {},
+  "exec_config": {},
+  "categories": [
+    "AI",
+    "3D",
+    "Development"
+  ],
+  "friendly_name": "Text to CAD",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.17.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-texttocad:1.19.0-rolling",
+      "uncompressed_size_mb": 18000,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.18.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-texttocad:1.19.0-rolling",
+      "uncompressed_size_mb": 18000,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-texttocad:1.19.0-rolling",
+      "uncompressed_size_mb": 18000,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.20.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-texttocad:1.20.0-rolling",
+      "uncompressed_size_mb": 18200,
+      "available_tags": [
+        "1.20.0-rolling"
+      ]
+    }
+  ]
+}
