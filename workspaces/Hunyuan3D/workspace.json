@@ -1,0 +1,54 @@
+{
+  "description": "Turn a single image into a 3D model with Hunyuan3D 2.1, downloaded after you accept its license. Not licensed for use in the EU, UK or South Korea. Needs an NVIDIA GPU with 10 GB of memory, or 21 GB for textures. Not affiliated with Tencent.",
+  "docker_registry": "https://sccr.sullyschoice.net",
+  "image_src": "hunyuan3d.png",
+  "gpu_count": 1,
+  "run_config": {},
+  "exec_config": {},
+  "categories": [
+    "AI",
+    "Multimedia",
+    "3D"
+  ],
+  "friendly_name": "Hunyuan3D 2.1",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.17.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-hunyuan3d:1.19.0-rolling",
+      "uncompressed_size_mb": 20000,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.18.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-hunyuan3d:1.19.0-rolling",
+      "uncompressed_size_mb": 20000,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-hunyuan3d:1.19.0-rolling",
+      "uncompressed_size_mb": 20000,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.20.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-hunyuan3d:1.20.0-rolling",
+      "uncompressed_size_mb": 20000,
+      "available_tags": [
+        "1.20.0-rolling"
+      ]
+    }
+  ]
+}

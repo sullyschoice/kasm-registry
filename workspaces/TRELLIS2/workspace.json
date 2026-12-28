@@ -1,0 +1,54 @@
+{
+  "description": "Microsoft's open-source TRELLIS.2 turns a single image into a textured 3D model. Needs an NVIDIA GPU with at least 24 GB of memory and a free Hugging Face account. Includes components for non-commercial use only.",
+  "docker_registry": "https://sccr.sullyschoice.net",
+  "image_src": "trellis2.png",
+  "gpu_count": 1,
+  "run_config": {},
+  "exec_config": {},
+  "categories": [
+    "AI",
+    "Multimedia",
+    "3D"
+  ],
+  "friendly_name": "TRELLIS.2",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.17.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-trellis:1.19.0-rolling",
+      "uncompressed_size_mb": 16000,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.18.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-trellis:1.19.0-rolling",
+      "uncompressed_size_mb": 16000,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-trellis:1.19.0-rolling",
+      "uncompressed_size_mb": 16000,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.20.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-trellis:1.20.0-rolling",
+      "uncompressed_size_mb": 16000,
+      "available_tags": [
+        "1.20.0-rolling"
+      ]
+    }
+  ]
+}
