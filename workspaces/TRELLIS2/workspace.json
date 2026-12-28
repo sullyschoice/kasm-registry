@@ -20,7 +20,7 @@
     {
       "version": "1.17.x",
       "image": "sccr.sullyschoice.net/sullyschoice/kasm-trellis:1.19.0-rolling",
-      "uncompressed_size_mb": 16000,
+      "uncompressed_size_mb": 19300,
       "available_tags": [
         "1.19.0-rolling",
         "latest"
@@ -29,7 +29,7 @@
     {
       "version": "1.18.x",
       "image": "sccr.sullyschoice.net/sullyschoice/kasm-trellis:1.19.0-rolling",
-      "uncompressed_size_mb": 16000,
+      "uncompressed_size_mb": 19300,
       "available_tags": [
         "1.19.0-rolling",
         "latest"
@@ -38,7 +38,7 @@
     {
       "version": "1.19.x",
       "image": "sccr.sullyschoice.net/sullyschoice/kasm-trellis:1.19.0-rolling",
-      "uncompressed_size_mb": 16000,
+      "uncompressed_size_mb": 19300,
       "available_tags": [
         "1.19.0-rolling",
         "latest"
@@ -47,7 +47,7 @@
     {
       "version": "1.20.x",
       "image": "sccr.sullyschoice.net/sullyschoice/kasm-trellis:1.20.0-rolling",
-      "uncompressed_size_mb": 16000,
+      "uncompressed_size_mb": 19300,
       "available_tags": [
         "1.20.0-rolling"
       ]
