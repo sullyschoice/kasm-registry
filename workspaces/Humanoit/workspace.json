@@ -1,0 +1,55 @@
+{
+  "description": "Design 3D characters in Humanoit: body, face, hair, clothing and animation. Claude Code runs next to it with Humanoit's MCP server and skills, plus cloth simulation, GIMP and nomacs. Sign in with your own Claude account. The character files are downloaded at the first start, after you accept their terms. A GPU is recommended.",
+  "docker_registry": "https://sccr.sullyschoice.net",
+  "image_src": "humanoit.png",
+  "cores": 4,
+  "memory": 8192,
+  "run_config": {},
+  "exec_config": {},
+  "categories": [
+    "AI",
+    "3D",
+    "Multimedia"
+  ],
+  "friendly_name": "Humanoit",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.17.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-humanoit:1.19.0-rolling",
+      "uncompressed_size_mb": 17900,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.18.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-humanoit:1.19.0-rolling",
+      "uncompressed_size_mb": 17900,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-humanoit:1.19.0-rolling",
+      "uncompressed_size_mb": 17900,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.20.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-humanoit:1.20.0-rolling",
+      "uncompressed_size_mb": 17900,
+      "available_tags": [
+        "1.20.0-rolling"
+      ]
+    }
+  ]
+}
