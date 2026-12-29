@@ -1,0 +1,55 @@
+{
+  "description": "Turn a sculpted or AI-generated character into a printable figure with working joints. Blender 5.2 LTS runs next to Claude Code, already connected, with Click Joints, 3D Print Toolbox, 3MF export and 299 Tools ready to use. Includes GIMP and nomacs; sign in with your own Claude account.",
+  "docker_registry": "https://sccr.sullyschoice.net",
+  "image_src": "figure-workshop.png",
+  "cores": 4,
+  "memory": 8192,
+  "run_config": {},
+  "exec_config": {},
+  "categories": [
+    "AI",
+    "3D",
+    "Multimedia"
+  ],
+  "friendly_name": "Figure Workshop",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.17.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-figure-workshop:1.19.0-rolling",
+      "uncompressed_size_mb": 18600,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.18.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-figure-workshop:1.19.0-rolling",
+      "uncompressed_size_mb": 18600,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.19.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-figure-workshop:1.19.0-rolling",
+      "uncompressed_size_mb": 18600,
+      "available_tags": [
+        "1.19.0-rolling",
+        "latest"
+      ]
+    },
+    {
+      "version": "1.20.x",
+      "image": "sccr.sullyschoice.net/sullyschoice/kasm-figure-workshop:1.20.0-rolling",
+      "uncompressed_size_mb": 18600,
+      "available_tags": [
+        "1.20.0-rolling"
+      ]
+    }
+  ]
+}
