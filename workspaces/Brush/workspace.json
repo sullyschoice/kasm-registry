@@ -1,9 +1,12 @@
 {
-  "description": "Brush is an open-source 3D reconstruction engine using Gaussian splatting. Train and view splats from COLMAP or Nerfstudio datasets, accelerated on any modern GPU through WebGPU/Vulkan.",
+  "description": "Gaussian splatting tools in one desktop: Brush, LichtFeld Studio, COLMAP, InfiniSplat v3 and SuperSplat, with Claude Code, Docker and Google Chrome. Docker starts by itself and needs a privileged session, so only give this workspace to people you trust. InfiniSplat downloads 16.5 GB of model files the first time it's opened. An NVIDIA GPU and 16 GB of memory are recommended.",
   "docker_registry": "https://sccr.sullyschoice.net",
   "image_src": "brush.png",
   "gpu_count": 1,
-  "run_config": {},
+  "run_config": {
+    "hostname": "kasm",
+    "privileged": true
+  },
   "exec_config": {},
   "categories": [
     "Multimedia",
@@ -18,7 +21,7 @@
     {
       "version": "1.17.x",
       "image": "sccr.sullyschoice.net/sullyschoice/kasm-brush:1.19.0-rolling",
-      "uncompressed_size_mb": 5300,
+      "uncompressed_size_mb": 28000,
       "available_tags": [
         "1.19.0-rolling",
         "latest"
@@ -27,7 +30,7 @@
     {
       "version": "1.18.x",
       "image": "sccr.sullyschoice.net/sullyschoice/kasm-brush:1.19.0-rolling",
-      "uncompressed_size_mb": 5300,
+      "uncompressed_size_mb": 28000,
       "available_tags": [
         "1.19.0-rolling",
         "latest"
@@ -36,7 +39,7 @@
     {
       "version": "1.19.x",
       "image": "sccr.sullyschoice.net/sullyschoice/kasm-brush:1.19.0-rolling",
-      "uncompressed_size_mb": 5300,
+      "uncompressed_size_mb": 28000,
       "available_tags": [
         "1.19.0-rolling",
         "latest"
@@ -45,7 +48,7 @@
     {
       "version": "1.20.x",
       "image": "sccr.sullyschoice.net/sullyschoice/kasm-brush:1.20.0-rolling",
-      "uncompressed_size_mb": 5300,
+      "uncompressed_size_mb": 28000,
       "available_tags": [
         "1.20.0-rolling"
       ]
